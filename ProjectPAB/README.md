@@ -1,6 +1,6 @@
-# MindSleep - Sleep & Mood Tracking App
+# Serenitics - Sleep & Mood Tracking App
 
-**MindSleep** adalah aplikasi mobile Android yang dirancang untuk membantu pengguna memantau kualitas tidur dan kondisi suasana hati (mood) sebagai upaya meningkatkan kesehatan mental dan kesejahteraan hidup.
+**Serenitics** adalah aplikasi mobile Android yang dirancang untuk membantu pengguna memantau kualitas tidur dan kondisi suasana hati (mood) sebagai upaya meningkatkan kesehatan mental dan kesejahteraan hidup.
 
 ## 📱 Fitur Utama
 
@@ -119,8 +119,8 @@ app/
 │   ├── data/                              # Data Layer
 │   │   ├── SleepAndMoodEntities.kt       # Database entities
 │   │   ├── SleepAndMoodDao.kt            # Data Access Objects
-│   │   ├── MindSleepDatabase.kt          # Room database
-│   │   └── MindSleepRepository.kt        # Repository (single source of truth)
+│   │   ├── SereniticsDatabase.kt          # Room database
+│   │   └── SereniticsRepository.kt        # Repository (single source of truth)
 │   │
 │   └── ui/                                # Presentation Layer
 │       ├── splash/
@@ -209,7 +209,7 @@ Aplikasi memberikan rekomendasi otomatis berdasarkan:
 
 3. **Database**:
    - Database akan dibuat otomatis saat first run
-   - Lokasi: `/data/data/com.example.projectpab/databases/mindsleep.db`
+   - Lokasi: `/data/data/com.example.projectpab/databases/Serenitics.db`
 
 ## 📈 Flow Penggunaan Aplikasi
 
@@ -324,4 +324,4 @@ Developed with ❤️ using:
 
 ---
 
-**MindSleep** - Better Sleep, Better Life 🌙💙
+**Serenitics** - Better Sleep, Better Life 🌙💙
