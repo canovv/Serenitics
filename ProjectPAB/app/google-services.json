@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "956356867654",
+    "project_id": "serenitic-d4390",
+    "storage_bucket": "serenitic-d4390.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956356867654:android:09721bfd15b0cef81b3c47",
+        "android_client_info": {
+          "package_name": "com.Srenitics.projectpab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "956356867654-53ulcqpo2el3kh0puq83rgbm7let40f3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.Srenitics.projectpab",
+            "certificate_hash": "d0a13270465a47d918e23312b4fe23cd52db22f4"
+          }
+        },
+        {
+          "client_id": "956356867654-72q4e8ru0dgcvnbjh75akhq8bgtiifvr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCY-oesJd3Dx_NnzdLqxEmyN0TdkgFOCyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "956356867654-72q4e8ru0dgcvnbjh75akhq8bgtiifvr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
