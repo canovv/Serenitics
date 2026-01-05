@@ -324,4 +324,4 @@ Developed with ❤️ using:
 
 ---
 
-**Serenitics** - Better Sleep, Better Life 🌙💙
+**Serenitics** - Better Sleep, Better Mind 🌙💙
